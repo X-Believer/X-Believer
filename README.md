@@ -1,4 +1,4 @@
-# Hey, I’m Shuyang Xing 👋
+<img src="assets/shuyang-signal.svg" width="1200" alt="Shuyang Xing, Unreal Engine Gameplay Developer">
 
 **Unreal Engine gameplay developer · C++ & Blueprints**
 
@@ -6,11 +6,11 @@ I love the moment a combat mechanic starts to feel right. Then I want to know wh
 
 ## GameDevXLib
 
-[![Explore GameDevXLib, my interactive Unreal Engine and game design archive. The entrance lets you step through a sphere sweep against a thin wall.](assets/gamedevxlib.jpg)](https://x-believer.github.io/GameDevXLib/)
+[![Explore GameDevXLib, my interactive Unreal Engine and game design archive. The entrance features ten interactive game development experiments.](assets/gamedevxlib.jpg)](https://x-believer.github.io/GameDevXLib/)
 
-I built a playable reading room for the things I wish I’d known earlier. Step through a collision experiment, follow a GAS question into the project code, or open a GDC talk beside my Chinese reading notes.
+I built a playable reading room for the things I wish I’d known earlier. Step through a collision experiment, follow a GAS question into the project code, or open a GDC talk alongside my notes. All 325 studies are available in English and Chinese.
 
-**[Enter the archive](https://x-believer.github.io/GameDevXLib/)** · [Search the library](https://x-believer.github.io/GameDevXLib/library/) · [Practice GAS interviews](https://x-believer.github.io/GameDevXLib/interview/) · [Browse GDC talks](https://x-believer.github.io/GameDevXLib/gdc/)
+**[English archive](https://x-believer.github.io/GameDevXLib/en/)** · **[中文档案](https://x-believer.github.io/GameDevXLib/)** · [GAS interviews](https://x-believer.github.io/GameDevXLib/en/interview/) · [GDC yearbook](https://x-believer.github.io/GameDevXLib/en/gdc/)
 
 ## My workbench
 
