@@ -1,7 +1,6 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/shuyang-signal-still.svg">
-  <img src="assets/shuyang-signal.svg" width="1200" alt="Shuyang Xing, Unreal Engine Gameplay Developer">
-</picture>
+<a href="https://x-believer.github.io/GameDevXLib/"><img src="assets/gdx-mark.svg" width="138" alt="GameDevXLib X emblem"></a>
+
+# Shuyang Xing
 
 **Unreal Engine gameplay developer · C++ & Blueprints**
 
@@ -17,12 +16,7 @@ I built a playable reading room for the things I wish I’d known earlier. Step 
 
 ## My workbench
 
-| Area | Tools and systems |
-| --- | --- |
-| Gameplay | Unreal Engine, C++, Blueprints, Gameplay Ability System, combat AI |
-| Multiplayer | Replication, client/server gameplay, dedicated servers |
-| Player experience | Enhanced Input, UMG, CommonUI, Niagara |
-| Development tools | Editor extensions, profiling, reproducible gameplay experiments |
+![Unreal Engine, C++, Blueprints, Gameplay Ability System, multiplayer and dedicated servers, UMG and CommonUI, Niagara, and editor tooling](assets/workbench.svg)
 
 ## Selected projects
 
