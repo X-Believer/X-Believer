@@ -1,4 +1,6 @@
-<a href="https://x-believer.github.io/GameDevXLib/"><img src="assets/gdx-mark.svg" width="138" alt="GameDevXLib X emblem"></a>
+<p align="center">
+  <a href="https://x-believer.github.io/GameDevXLib/"><img src="assets/gdx-mark.svg" width="220" alt="GameDevXLib X emblem"></a>
+</p>
 
 # Shuyang Xing
 
@@ -16,7 +18,7 @@ I built a playable reading room for the things I wish I’d known earlier. Step 
 
 ## My workbench
 
-![Unreal Engine, C++, Blueprints, Gameplay Ability System, multiplayer and dedicated servers, UMG and CommonUI, Niagara, and editor tooling](assets/workbench.svg)
+<img src="assets/workbench.svg" width="560" alt="Unreal Engine, C++, Blueprints, Gameplay Ability System, multiplayer and dedicated servers, UMG and CommonUI, Niagara, and editor tooling">
 
 ## Selected projects
 
