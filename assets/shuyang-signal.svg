@@ -19,8 +19,8 @@
     </radialGradient>
   </defs>
   <style>
-    .orbit{transform-origin:1000px 170px;animation:orbit 12s linear 2}
-    .signal{animation:signal 3s ease-in-out 6 alternate}
+    .orbit{transform-origin:1000px 170px;animation:orbit 4.5s ease-out 1}
+    .signal{animation:signal 2s ease-in-out 2 alternate}
     @keyframes orbit{to{transform:rotate(360deg)}}
     @keyframes signal{from{opacity:.3}to{opacity:1}}
     @media(prefers-reduced-motion:reduce){.orbit,.signal{animation:none}}

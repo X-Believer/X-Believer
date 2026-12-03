@@ -1,4 +1,7 @@
-<img src="assets/shuyang-signal.svg" width="1200" alt="Shuyang Xing, Unreal Engine Gameplay Developer">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/shuyang-signal-still.svg">
+  <img src="assets/shuyang-signal.svg" width="1200" alt="Shuyang Xing, Unreal Engine Gameplay Developer">
+</picture>
 
 **Unreal Engine gameplay developer · C++ & Blueprints**
 
