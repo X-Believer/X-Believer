@@ -1,8 +1,4 @@
-<p align="center">
-  <a href="https://x-believer.github.io/GameDevXLib/"><img src="assets/gdx-mark.svg" width="220" alt="GameDevXLib X emblem"></a>
-</p>
-
-# Shuyang Xing
+<a href="https://x-believer.github.io/GameDevXLib/"><img src="assets/profile-banner.svg" width="1280" alt="SHUYANG XING"></a>
 
 **Unreal Engine gameplay developer · C++ & Blueprints**
 
@@ -18,7 +14,12 @@ I built a playable reading room for the things I wish I’d known earlier. Step 
 
 ## My workbench
 
-<img src="assets/workbench.svg" width="560" alt="Unreal Engine, C++, Blueprints, Gameplay Ability System, multiplayer and dedicated servers, UMG and CommonUI, Niagara, and editor tooling">
+<picture>
+  <source media="(max-width: 650px)" srcset="assets/workbench-mobile.svg">
+  <img src="assets/workbench.svg" width="1280" alt="Unreal Engine, Unity, C++, C#, Visual Studio, Git, Python, and AWS">
+</picture>
+
+**Unreal Engine systems** · Blueprints, Gameplay Ability System, replication and dedicated servers, Enhanced Input, UMG, CommonUI, Niagara and editor tooling.
 
 ## Selected projects
 
@@ -26,8 +27,8 @@ I built a playable reading room for the things I wish I’d known earlier. Step 
 | --- | --- |
 | **[GAS Learning: Throne](https://github.com/X-Believer/GAS_Learning_Throne)** | Ability systems, combat, AI, items, and save systems in a larger Unreal project. |
 | **[Multiplayer FPS](https://github.com/X-Believer/Learning_FPSMultiplayer)** | Weapons, health, match flow, and the systems behind a networked shooter. |
-| **[Dedicated Server](https://github.com/X-Believer/Learning_DedicateServer)** | Server-side architecture and multiplayer shooter development. |
-| **[Frontend UI](https://github.com/X-Believer/Learning_FrontendUI)** | Game frontend flows built with UMG, CommonUI, and Enhanced Input. |
+| **[Dedicated Server](https://github.com/X-Believer/Learning_DedicateServer)** | A UE5 multiplayer shooter server that builds a separate server target, integrates Amazon GameLift, and traces process readiness, game-session activation, and player joins. |
+| **[Frontend UI](https://github.com/X-Believer/Learning_FrontendUI)** | A UE frontend built with UMG, CommonUI, and Enhanced Input, with separate flows for game settings, input navigation, and loading screens. |
 | **[Editor Extensions](https://github.com/X-Believer/Learning_ExtendEditor)** | Tools and experiments for a better Unreal development workflow. |
 
 
