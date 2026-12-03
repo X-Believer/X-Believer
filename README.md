@@ -27,3 +27,13 @@ I built a playable reading room for the things I wish I’d known earlier. Step 
 | **[Dedicated Server](https://github.com/X-Believer/Learning_DedicateServer)** | Server-side architecture and multiplayer shooter development. |
 | **[Frontend UI](https://github.com/X-Believer/Learning_FrontendUI)** | Game frontend flows built with UMG, CommonUI, and Enhanced Input. |
 | **[Editor Extensions](https://github.com/X-Believer/Learning_ExtendEditor)** | Tools and experiments for a better Unreal development workflow. |
+
+
+## Contributions
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/contributions-static.svg">
+  <img src="assets/contributions-snake.svg" alt="A gold snake animates across my GitHub contribution calendar">
+</picture>
+
+[Static contribution chart](assets/contributions-static.svg)
