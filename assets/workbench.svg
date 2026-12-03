@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 234" role="img" aria-labelledby="title desc">
+  <title id="title">Shuyang Xing’s Unreal Engine technical stack</title>
+  <desc id="desc">Unreal Engine, C++, Blueprints, Gameplay Ability System, replication and dedicated servers, UMG and CommonUI, Niagara, and editor tooling.</desc>
+  <defs>
+    <g id="tile">
+      <rect x="1" y="1" width="191" height="109" rx="9" fill="#152127" stroke="#34494f" stroke-width="1.5"/>
+      <path d="M15 14h25" stroke="#ddc69c" stroke-width="2"/>
+    </g>
+  </defs>
+  <g font-family="system-ui,Segoe UI,sans-serif" font-size="15" font-weight="650" text-anchor="middle" fill="#eef1eb">
+    <g transform="translate(2 2)">
+      <use href="#tile"/><circle cx="96" cy="45" r="23" fill="none" stroke="#ddc69c" stroke-width="2"/>
+      <text x="96" y="51" font-size="18">UE</text><text x="96" y="92">Unreal Engine</text>
+    </g>
+    <g transform="translate(203 2)">
+      <use href="#tile"/><path d="m96 22 22 12v23L96 69 74 57V34z" fill="none" stroke="#ddc69c" stroke-width="2"/>
+      <text x="96" y="51" font-size="16">C++</text><text x="96" y="92">C++</text>
+    </g>
+    <g transform="translate(404 2)">
+      <use href="#tile"/><path d="M93 33h12v26h9M93 47h13" stroke="#91abb3" stroke-width="2" fill="none"/>
+      <g fill="#17252b" stroke="#ddc69c" stroke-width="2"><rect x="68" y="25" width="25" height="29" rx="3"/><rect x="107" y="48" width="18" height="20" rx="3"/></g>
+      <text x="96" y="92">Blueprints</text>
+    </g>
+    <g transform="translate(605 2)">
+      <use href="#tile"/><path d="m99 20-24 29h18l-2 20 25-30h-17z" fill="none" stroke="#ddc69c" stroke-width="2.6" stroke-linejoin="round"/>
+      <text x="96" y="92">Gameplay Ability System</text>
+    </g>
+    <g transform="translate(2 120)">
+      <use href="#tile"/><path d="M74 61v-9L96 34l22 18v9M96 35v25" fill="none" stroke="#91abb3" stroke-width="2"/>
+      <g fill="#17252b" stroke="#ddc69c" stroke-width="2"><rect x="84" y="22" width="24" height="16" rx="3"/><rect x="67" y="55" width="14" height="12" rx="2"/><rect x="89" y="55" width="14" height="12" rx="2"/><rect x="111" y="55" width="14" height="12" rx="2"/></g>
+      <text x="96" y="92">Multiplayer &amp; Servers</text>
+    </g>
+    <g transform="translate(203 120)">
+      <use href="#tile"/><rect x="72" y="25" width="48" height="39" rx="4" fill="none" stroke="#ddc69c" stroke-width="2"/><path d="M72 35h48M86 35v29m7-19h18m-18 9h12" fill="none" stroke="#91abb3" stroke-width="2"/>
+      <text x="96" y="92">UMG &amp; CommonUI</text>
+    </g>
+    <g transform="translate(404 120)">
+      <use href="#tile"/><g fill="none" stroke="#ddc69c" stroke-width="2"><path d="M96 24v29m-14-14h28M77 52v12m-6-6h12m33-10v17m-8-8h16"/><circle cx="113" cy="28" r="3"/></g>
+      <text x="96" y="92">Niagara</text>
+    </g>
+    <g transform="translate(605 120)">
+      <use href="#tile"/><path d="M113 26a13 13 0 0 1-15 17L80 63a5 5 0 1 1-7-7l19-19a13 13 0 0 1 16-16l-8 9 5 5z" fill="none" stroke="#ddc69c" stroke-width="2" stroke-linejoin="round"/>
+      <text x="96" y="92">Editor Tooling</text>
+    </g>
+  </g>
+</svg>

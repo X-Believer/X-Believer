@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 100" role="img" aria-labelledby="title">
+  <title id="title">GameDevXLib X emblem</title>
+  <rect width="144" height="100" rx="12" fill="#131e25"/>
+  <path d="M0 50h144M72 0v100" stroke="#263840" stroke-width=".8"/>
+  <g transform="translate(13 22) scale(.38) translate(-1 0)" fill="none" stroke="#eef4f1" stroke-linejoin="bevel">
+    <path stroke-width="14" d="M58 18H105L155 55L205 18H252L181 72L252 126H205L155 89L105 126H58L129 72Z"/>
+    <path stroke-width="8" d="M64 56L83 70L64 84M250 57L225 70L250 83"/>
+  </g>
+</svg>
